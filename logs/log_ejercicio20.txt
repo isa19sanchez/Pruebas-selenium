@@ -1,0 +1,21 @@
+[21:25:42] LOG 1: Inicializando el entorno de pruebas WebDriver de manera limpia.
+[21:25:47] LOG 2: Acceso exitoso a la página de inicio de Wikipedia.
+[21:25:47] Evidencia completa creada: 01_pantalla_home_completa_20260617_212547.png
+[21:25:47] Evidencia de elemento creada: 01_elemento_logo_individual_20260617_212547.png
+[21:25:47] Evidencia de elemento creada: 02_elemento_input_vacio_20260617_212547.png
+[21:25:47] LOG 3: Input de búsqueda localizado en el DOM.
+[21:25:47] Evidencia de elemento creada: 03_elemento_boton_buscar_20260617_212547.png
+[21:25:47] LOG 4: Botón de ejecución de búsqueda localizado inicialmente.
+[21:25:48] LOG 5: Ingreso de la palabra clave 'Automation' en el campo de texto.
+[21:25:48] Evidencia completa creada: 02_pantalla_criterio_ingresado_20260617_212548.png
+[21:25:49] LOG 6: Página del artículo cargada de forma correcta.
+[21:25:50] Evidencia completa creada: 03_pantalla_articulo_cargado_20260617_212549.png
+[21:25:50] Evidencia de elemento creada: 04_elemento_titulo_articulo_20260617_212550.png
+[21:25:50] LOG 7: Título del artículo verificado: Resultados de la búsqueda
+[21:25:50] Evidencia de elemento creada: 05_elemento_primer_parrafo_20260617_212550.png
+[21:25:50] LOG 8: Primer bloque de texto del artículo extraído.
+[21:25:51] Evidencia completa creada: 04_pantalla_contexto_lectura_20260617_212550.png
+[21:25:51] LOG 9: Desplazamiento y visualización del footer completada.
+[21:25:51] Evidencia completa creada: 05_pantalla_seccion_footer_20260617_212551.png
+[21:25:51] Evidencia completa creada: 06_pantalla_cierre_flujo_20260617_212551.png
+[21:25:51] LOG 10: Ejecución completa finalizada con todas las metas de validación cubiertas.
